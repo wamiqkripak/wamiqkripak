@@ -11,9 +11,14 @@ I use this account to share original experiments and reusable, documented softwa
 
 - **[KRIPAK Creative Workflow Skills](https://github.com/wamiqkripak/kripak-creative-workflow-skills)** — seven original, independently written workflows for creative web design, motion, 3D, quality and safe releases.
 
+- **[Educational Simulations](https://github.com/wamiqkripak/educational-simulations)** — three silent browser storytelling experiments with tested mathematical models.
+- **[KRIPAK Fitness](https://github.com/wamiqkripak/kripak-fitness)** — a local-first workout journal and progress tracker adapted from an earlier app concept.
+- **[Good Bite Club](https://github.com/wamiqkripak/good-bite-club)** — fictional hospitality 3D menu configurator with procedural models and interaction controls.
+
 ## Interests
 
 Creative web engineering · Product motion · AI-assisted development · Dependable workflow automation
 
 [KRIPAK Studio website](https://kripak-website.vercel.app)
+
 
